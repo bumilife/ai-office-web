@@ -23,6 +23,11 @@
   box-sizing: border-box;
 }
 
+/* 클래스의 display 규칙보다 hidden 속성이 우선하도록 고정 */
+[hidden] {
+  display: none !important;
+}
+
 html,
 body {
   height: 100%;
