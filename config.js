@@ -7,6 +7,6 @@
  *  RELAY_URL        : Render 에 배포한 ai-office-relay 주소 (끝에 / 없이)
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "REPLACE_WITH_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
-  RELAY_URL: "https://REPLACE_WITH_RENDER_URL",
+  GOOGLE_CLIENT_ID: "974107505043-7puq5766ql72rdvnm6pc110n3p5ln53c.apps.googleusercontent.com",
+  RELAY_URL: "https://ai-office-relay-qjse.onrender.com",
 };
